@@ -20,7 +20,7 @@ A clean and interactive To-Do application built using HTML, CSS, and JavaScript.
  Tasks remain saved even after refreshing the page
 
 # Live Demo
-
+https://nyx-anna.github.io/To-do/
 
 # Learnings
  DOM Manipulation
@@ -28,5 +28,4 @@ A clean and interactive To-Do application built using HTML, CSS, and JavaScript.
  Local Storage usage
  Dynamic UI updates
 
-# Made With 💜
- Built with 💻 and consistency ✨
+Made With 💜
